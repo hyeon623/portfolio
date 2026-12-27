@@ -1,3 +1,5 @@
+import researchHousesData from "./research-houses.json";
+
 export type ImageDimensions = {
   width: number;
   height: number;
@@ -213,6 +215,12 @@ export const imageDimensions: Record<string, ImageDimensions> = {
   "/images/홍천동물조각테마파크/05.png": { width: 2752, height: 1536 },
   "/images/홍천동물조각테마파크/06.png": { width: 2752, height: 1536 },
 };
+
+for (const house of researchHousesData as { id: string; images: { file: string; width: number; height: number }[] }[]) {
+  for (const image of house.images) {
+    imageDimensions[`/images/design research/${house.id}/${image.file}`] = { width: image.width, height: image.height };
+  }
+}
 
 function lookupImageDimensions(path: string): ImageDimensions | undefined {
   const direct = imageDimensions[path];

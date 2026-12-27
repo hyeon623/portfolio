@@ -1,3 +1,21 @@
+import researchHousesData from "./research-houses.json";
+
+type ResearchHouse = {
+  id: string;
+  title: string;
+  titleKo: string;
+  date: string;
+  style: string;
+  description: string;
+  descriptionKo: string;
+  instagram: string;
+  images: { file: string; width: number; height: number }[];
+};
+
+// Daily AI concept-home studies from ROOMTONE, newest first. Updated by the ROOMTONE pipeline.
+export const researchHouses = (researchHousesData as ResearchHouse[]).slice().reverse();
+export const RESEARCH_IMAGE_DIR = "/images/design research";
+
 type ProjectData = {
   number: string;
   title: string;
@@ -40,6 +58,7 @@ export const CATEGORY_TITLE_KO: Record<string, string> = {
   "04": "프로덕션 디자인",
   "05": "컨셉 비주얼라이제이션",
   "06": "디자인 탐구",
+  "07": "디자인 연구",
 };
 
 const PROJECT_TITLE_KO: Record<string, string> = {
@@ -299,6 +318,19 @@ export const portfolioCategories: PortfolioCategory[] = [
         subtitle: "Design Explorations",
       },
     ],
+  },
+  {
+    number: "07",
+    title: "Design Research",
+    titleKo: "디자인 연구",
+    subtitle: `${researchHouses.length} Studies`,
+    projects: researchHouses.map((house) => ({
+      id: house.id,
+      title: house.title,
+      titleKo: house.titleKo,
+      subtitle: "AI Concept Home",
+      subtitleKo: "AI 컨셉 하우스",
+    })),
   },
 ];
 
@@ -927,6 +959,19 @@ const galleries: Record<string, Gallery> = {
   ...conceptVisualizationProjects,
   ...designExplorationProjects,
 };
+for (const house of researchHouses) {
+  galleries[house.id] = {
+    imageDir: `${RESEARCH_IMAGE_DIR}/${house.id}`,
+    images: house.images.map((image) => image.file),
+    year: house.date.replaceAll("-", "."),
+    role: "Concept & AI Image Direction",
+    roleKo: "컨셉·AI 이미지 디렉션",
+    scope: "AI-generated concept home",
+    scopeKo: "AI 생성 컨셉 하우스",
+    description: house.description,
+    descriptionKo: house.descriptionKo,
+  };
+}
 for (const film of filmStageProjects) {
   galleries[film.slug] = {
     film, imageDir: `${FILM_STAGE_IMAGE_DIR}/${film.folder}`, images: film.images,
@@ -940,6 +985,7 @@ export const filters: Record<string, [string, string]> = {
   "04": ["Production", "프로덕션"],
   "05": ["Concept", "콘셉트"],
   "06": ["Explorations", "디자인 탐구"],
+  "07": ["Research", "디자인 연구"],
 };
 
 // Lead with a range of media in the unfiltered index.
@@ -1000,7 +1046,8 @@ function findProject(id: string) {
 
 export const workIndex = [
   ...firstWorks.map(findProject),
-  ...projects.filter((project) => !firstWorks.includes(project.id)),
+  // Design Research grows every day, so it lives under its own filter instead of the main index.
+  ...projects.filter((project) => !firstWorks.includes(project.id) && project.category.number !== "07"),
 ];
 
 export const featured = [
