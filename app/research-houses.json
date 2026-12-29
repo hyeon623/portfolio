@@ -1521,5 +1521,109 @@
     "height": 1350
    }
   ]
+ },
+ {
+  "id": "rt-53",
+  "titleKo": "들판 속 정적의 집",
+  "title": "Charred wood, oak, and a quiet horizon",
+  "date": "2026-12-29",
+  "style": "japandi",
+  "descriptionKo": "억새 들판의 시선을 낮게 수평으로 잘라내는 정갈한 목조 단층 집 · 단층 독채 주택 · 억새와 잔풀이 일렁이는 넓은 들판 한가운데",
+  "description": "Charred wood, oak, and a quiet horizon. An AI-generated concept home study from ROOMTONE.",
+  "instagram": "https://www.instagram.com/p/DhgsPdtAYc7/",
+  "images": [
+   {
+    "file": "01.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "02.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "03.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "04.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "05.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "06.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "07.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "08.webp",
+    "width": 1080,
+    "height": 1350
+   }
+  ]
+ },
+ {
+  "id": "rt-54",
+  "titleKo": "검은 석재와 서늘한 쉼",
+  "title": "Dark stone, still waters, and mountain silence",
+  "date": "2026-12-29",
+  "style": "wabi-sabi",
+  "descriptionKo": "화산암의 거친 질감과 깊은 음영이 비우는 정적의 휴식처 · 단층 석조 주택 · 검은 자갈과 낮은 고사리가 자라는 서늘한 산자락",
+  "description": "Dark stone, still waters, and mountain silence. An AI-generated concept home study from ROOMTONE.",
+  "instagram": "https://www.instagram.com/p/DhhcTO-AeKZ/",
+  "images": [
+   {
+    "file": "01.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "02.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "03.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "04.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "05.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "06.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "07.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "08.webp",
+    "width": 1080,
+    "height": 1350
+   }
+  ]
  }
 ]
