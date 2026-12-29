@@ -1625,5 +1625,52 @@
     "height": 1350
    }
   ]
+ },
+ {
+  "id": "rt-47",
+  "titleKo": "북녘 해안의 쉼터",
+  "title": "Warm light against the northern wind",
+  "date": "2026-12-29",
+  "style": "scandinavian",
+  "descriptionKo": "차갑고 단정한 풍경 속에서 온기를 품은 스칸디나비아식 목구조 주택 · 박배지붕 목조 주택 · 바람부는 북방 해안 언덕",
+  "description": "Warm light against the northern wind. A concept home designed by Kim Dong Hyeon, visualized with AI.",
+  "instagram": "https://www.instagram.com/p/DhiB5TUAdbq/",
+  "images": [
+   {
+    "file": "01.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "02.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "03.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "04.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "05.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "06.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "07.webp",
+    "width": 1080,
+    "height": 1350
+   }
+  ]
  }
 ]
