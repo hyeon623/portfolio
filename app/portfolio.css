@@ -299,6 +299,36 @@ html:has(.pf-lightbox[open]) { overflow: hidden }
   .pf-grid .pf-field { display: none }
   .pf-bottom { flex-wrap: wrap }
 }
+/* Concept Homes: a quiet horizontal strip between the main work and the profile. */
+.pf-homes { border-top: 1px solid var(--ink); padding: clamp(2.2rem, 3.2vw, 4rem) 0 clamp(3.5rem, 6vw, 7rem) }
+.pf-homes-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 2rem; margin-bottom: clamp(1.4rem, 2vw, 2.4rem) }
+.pf-homes h2 { font-size: clamp(2rem, 2.8vw, 3.75rem); font-weight: 510; letter-spacing: -.055em; line-height: 1.1 }
+.pf-homes h2 sup { font-size: .41em; font-weight: 500; top: -.98em; margin-left: .37em; color: var(--muted); position: relative; vertical-align: baseline; letter-spacing: -.03em }
+.pf-homes-head p { color: var(--muted); font-size: clamp(.95rem, 1.1vw, 1.2rem); line-height: 1.6; margin-top: .7rem; max-width: 40em; text-wrap: pretty }
+.pf-homes-all { display: inline-flex; align-items: center; gap: .3rem; white-space: nowrap; font-weight: 500; min-height: 2.75rem; border-bottom: 1px solid var(--ink) }
+.pf-homes-all svg { width: 1.2rem; height: 1.2rem }
+.pf .pf-homes-row { display: grid; grid-auto-flow: column; grid-auto-columns: clamp(14rem, 21vw, 22rem); gap: var(--gap);
+  overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: thin; padding-bottom: 1rem; margin-right: calc(var(--gutter) * -1); padding-right: var(--gutter) }
+.pf-homes-row li { scroll-snap-align: start }
+.pf-homes-row a { display: block }
+.pf-homes-row .pf-photo { aspect-ratio: 4/5 }
+.pf-homes-row h3 { font-size: clamp(1rem, 1.15vw, 1.3rem); font-weight: 530; letter-spacing: -.035em; line-height: 1.3; margin-top: .85rem }
+.pf-homes-row span { display: block; color: var(--muted); font-size: .875rem; margin-top: .2rem; font-variant-numeric: tabular-nums }
+@media (hover:hover) { .pf-homes-row a:hover img { transform: scale(1.04) } .pf-homes-all:hover { opacity: .7 } }
+@media (max-width: 639px) {
+  .pf-homes-head { flex-direction: column; align-items: flex-start; gap: .6rem }
+  .pf-homes h2 { font-size: 1.9rem }
+  .pf .pf-homes-row { grid-auto-columns: 62vw }
+  /* two columns keep the long project list easy to scan on a phone */
+  .pf .pf-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.6rem .75rem }
+  .pf-grid .pf-tile { gap: .6rem }
+  .pf-grid .pf-tile h3 { font-size: 1rem; letter-spacing: -.03em }
+  .pf-grid .pf-tile-title span { font-size: .8rem; margin-top: .2rem }
+  .pf .pf-grid .pf-field { display: none }
+  .pf-filters { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-right: calc(var(--gutter) * -1); padding-right: var(--gutter) }
+  .pf-filters::-webkit-scrollbar { display: none }
+  .pf .pf-filter-row { display: contents }
+}
 @media (prefers-reduced-motion: reduce) {
   .pf *, .pf *::before, .pf *::after { animation: none !important; transition: none !important }
 }

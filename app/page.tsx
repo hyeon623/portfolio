@@ -8,7 +8,7 @@ import {
 import { getImageDimensions } from "./image-dimensions";
 import {
   aboutParagraphs, CATEGORY_TITLE_KO, experience, featured, filters,
-  portfolioCategories, projects, workIndex, type Project,
+  portfolioCategories, projects, researchHouses, workIndex, type Project,
 } from "./portfolio-data";
 import "./portfolio.css";
 
@@ -238,6 +238,37 @@ function ProjectIndex({ lang, selected, remember }: {
                 <span lang={ko ? "en" : "ko"}>{title(p, ko ? "en" : "ko")}</span>
               </div>
               {!selected && <span className="pf-field">{filters[p.category.number][ko ? 1 : 0]}</span>}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
+// Daily concept homes get their own strip so they stay visible without flooding the main index.
+function ConceptHomes({ lang, remember }: { lang: Lang; remember: (id: string) => void }) {
+  const ko = lang === "ko";
+  const homes = projects.filter((p) => p.category.number === "07");
+  if (!homes.length) return null;
+  const dates = new Map(researchHouses.map((h) => [h.id, h.date.replaceAll("-", ".")]));
+  return (
+    <section id="concept-homes" className="pf-homes" aria-labelledby="pf-homes-title" tabIndex={-1}>
+      <div className="pf-homes-head">
+        <div>
+          <h2 id="pf-homes-title">{ko ? "컨셉 하우스" : "Concept Homes"}<sup>{homes.length}</sup></h2>
+          <p>{ko ? "매일 한 채씩 구상하는 집. 공간과 재료, 빛을 직접 설계하고 AI로 시각화합니다."
+            : "A new home, conceived every day. I design the space, materials and light, then visualize it with AI."}</p>
+        </div>
+        <a className="pf-homes-all" href="#work/07">{ko ? "전체 보기" : "View all"}<Icon name="next" /></a>
+      </div>
+      <ul className="pf-homes-row">
+        {homes.slice(0, 12).map((p) => (
+          <li key={p.id}>
+            <a id={`home-${p.id}`} href={p.href} onClick={(e) => remember(e.currentTarget.id)}>
+              <div className="pf-photo"><Image src={p.cover} fill sizes="(min-width: 720px) 22vw, 62vw" alt="" /></div>
+              <h3>{title(p, lang)}</h3>
+              <span>{dates.get(p.id)}</span>
             </a>
           </li>
         ))}
@@ -483,6 +514,7 @@ export default function Home() {
         <div hidden={!!project}>
           <Showcase lang={lang} remember={() => remember("")} />
           <ProjectIndex lang={lang} selected={selected} remember={remember} />
+          {selected !== "07" && <ConceptHomes lang={lang} remember={remember} />}
           <Profile lang={lang} />
         </div>
         {project && <ProjectDetail key={project.id} project={project} lang={lang} origin={origin} />}
