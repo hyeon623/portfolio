@@ -1672,5 +1672,109 @@
     "height": 1350
    }
   ]
+ },
+ {
+  "id": "rt-48",
+  "titleKo": "오래된 세월의 사원",
+  "title": "Weathered timber, grey earth, and falling light",
+  "date": "2026-12-30",
+  "style": "wabi-sabi",
+  "descriptionKo": "시간의 흔적과 불완전한 아름다움을 가감 없이 드러낸 와비사비 주택 · 단층 전통 개조 주택 · 오래된 감나무가 있는 마당",
+  "description": "Weathered timber, grey earth, and falling light. A concept home designed by Kim Dong Hyeon, visualized with AI.",
+  "instagram": "https://www.instagram.com/p/DhjQ1Y6Add9/",
+  "images": [
+   {
+    "file": "01.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "02.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "03.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "04.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "05.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "06.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "07.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "08.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "09.webp",
+    "width": 1080,
+    "height": 1350
+   }
+  ]
+ },
+ {
+  "id": "rt-49",
+  "titleKo": "지중해의 백색 아치",
+  "title": "Thick white walls facing the blue sea",
+  "date": "2026-12-30",
+  "style": "mediterranean",
+  "descriptionKo": "뜨거운 태양을 피하기 위해 두꺼운 벽과 아치형 개구부를 둔 집 · 2층 스투코 주택 · 푸른 바다가 내려다보이는 언덕",
+  "description": "Thick white walls facing the blue sea. A concept home designed by Kim Dong Hyeon, visualized with AI.",
+  "instagram": "https://www.instagram.com/p/Dhkmoy2gSOO/",
+  "images": [
+   {
+    "file": "01.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "02.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "03.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "04.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "05.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "06.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "07.webp",
+    "width": 1080,
+    "height": 1350
+   }
+  ]
  }
 ]
