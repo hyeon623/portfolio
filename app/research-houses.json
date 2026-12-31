@@ -1776,5 +1776,109 @@
     "height": 1350
    }
   ]
+ },
+ {
+  "id": "rt-55",
+  "titleKo": "수직으로 열린 도심집",
+  "title": "Concrete walls and a column of noon light",
+  "date": "2026-12-31",
+  "style": "minimal",
+  "descriptionKo": "좁은 대지의 한계를 수직 중정과 하늘 천창으로 극복한 미니멀 도심 주택 · 도심 협소주택 · 밀집한 도심 골목 안쪽 가상의 자투리 대지",
+  "description": "Concrete walls and a column of noon light. A concept home designed by Kim Dong Hyeon, visualized with AI.",
+  "instagram": "https://www.instagram.com/p/Dhl1nPAAeIu/",
+  "images": [
+   {
+    "file": "01.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "02.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "03.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "04.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "05.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "06.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "07.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "08.webp",
+    "width": 1080,
+    "height": 1350
+   }
+  ]
+ },
+ {
+  "id": "rt-57",
+  "titleKo": "바위와 바람의 평원",
+  "title": "Where the desert meets the low horizon",
+  "date": "2026-12-31",
+  "style": "desert modern",
+  "descriptionKo": "거친 사막의 대지와 수평으로 흐르는 로우 프로파일 하우스 · 단층 저층 주택 · 건조한 사막 평원",
+  "description": "Where the desert meets the low horizon. A concept home designed by Kim Dong Hyeon, visualized with AI.",
+  "instagram": "https://www.instagram.com/p/DhnLb5ggQQd/",
+  "images": [
+   {
+    "file": "01.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "02.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "03.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "04.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "05.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "06.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "07.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "08.webp",
+    "width": 1080,
+    "height": 1350
+   }
+  ]
  }
 ]
