@@ -1880,5 +1880,104 @@
     "height": 1350
    }
   ]
+ },
+ {
+  "id": "rt-58",
+  "titleKo": "해풍이 빚은 백색 벽",
+  "title": "White plaster, terracotta, and the quiet sea",
+  "date": "2027-01-01",
+  "style": "mediterranean",
+  "descriptionKo": "지중해의 강한 빛을 부드럽게 확산시키는 유기적 곡선의 집 · 2층 복층 주택 · 바다가 내려다보이는 해안 절벽",
+  "description": "White plaster, terracotta, and the quiet sea. A concept home designed by Kim Dong Hyeon, visualized with AI.",
+  "instagram": "https://www.instagram.com/p/DhoaYyJAQTx/",
+  "images": [
+   {
+    "file": "01.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "02.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "03.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "04.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "05.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "06.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "07.webp",
+    "width": 1080,
+    "height": 1350
+   }
+  ]
+ },
+ {
+  "id": "rt-59",
+  "titleKo": "이끼 내린 북쪽 오솔길",
+  "title": "Pine scent and cold fog at the window",
+  "date": "2027-01-01",
+  "style": "forest cabin",
+  "descriptionKo": "서늘한 기운과 침엽수의 향이 머무는 고요한 목조 산장 · 단층 캐빈 · 안개 낀 북부 침엽수림",
+  "description": "Pine scent and cold fog at the window. A concept home designed by Kim Dong Hyeon, visualized with AI.",
+  "instagram": "https://www.instagram.com/p/DhpwYSoAezu/",
+  "images": [
+   {
+    "file": "01.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "02.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "03.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "04.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "05.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "06.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "07.webp",
+    "width": 1080,
+    "height": 1350
+   },
+   {
+    "file": "08.webp",
+    "width": 1080,
+    "height": 1350
+   }
+  ]
  }
 ]
